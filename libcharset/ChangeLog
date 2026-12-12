@@ -1,3 +1,12 @@
+2026-12-12  Bruno Haible  <bruno@clisp.org>
+
+	Update from gnulib.
+	2026-06-10  Bruno Haible  <bruno@clisp.org>
+		Improve support for new locales supported by Windows UCRT.
+		* localcharset.c (locale_charset) [WINDOWS_NATIVE]: For locale
+		names without a dot, try GetLocaleInfoEx before falling back on
+		GetACP.
+
 2026-10-31  Bruno Haible  <bruno@clisp.org>
 
 	Distribute autogen.sh.
